@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "dataset_id": "on003987",
-  "source": "openneuro",
-  "source_id": "ds003987",
+  "pipeline_stage": "validated",
   "title": "EEG: Amphetamine trials 5CCPT and Probabilistic Learning",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "James F Cavanagh": {},
     "Greg Light": {},
@@ -11,21 +11,64 @@
     "Jonathan Brigman": {},
     "Jared Young": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds003987.v1.0.0",
       "identifier_type": "DOI",
       "relation_type": "IsIdenticalTo"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on003987",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=on003987",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.1.1",
-  "recording_modality": [
+  "modalities": [
     "eeg"
   ],
-  "datatypes": [
-    "eeg"
-  ]
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "0.0 KB (1 files)"
+  ],
+  "formats": [
+    ".fdt",
+    ".json",
+    ".m",
+    ".mat",
+    ".md",
+    ".png",
+    ".pptx",
+    ".set",
+    ".tsv",
+    ".txt",
+    ".xlsx"
+  ],
+  "description": "This dataset comprises electroencephalography (EEG) recordings from a cross-species pharmacological study examining electrophysiological biomarkers across behavioral dimensions. The study includes 23 human subjects and 28 mice exposed to amphetamine under three (humans) or four (mice) drug conditions, performing two cognitive tasks: the 5-Choice Continuous Performance Task and a Probabilistic Learning Task. Data were collected between 2016-2019 and analyzed through 2021, with EEG signals downsampled to 500 Hz and converted to EEGLAB format for standardized processing.",
+  "methods_description": "EEG data were collected during two behavioral tasks (5CCPT and Probabilistic Learning Task) under multiple drug conditions (placebo, 10mg, and 20mg amphetamine for humans; placebo, 0.1, 0.3, and 1.0 mg/kg for mice). EEG triggers were encoded as odd binary recombinations translated to 0-255 values in MATLAB. Original .bdf files were imported into EEGLAB, downsampled to 500 Hz, and saved as .set files for analysis.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "amphetamine"
+    },
+    {
+      "term": "continuous performance task"
+    },
+    {
+      "term": "probabilistic learning"
+    },
+    {
+      "term": "cross-species"
+    },
+    {
+      "term": "electrophysiology"
+    }
+  ],
+  "source_hash": "cc31d1b70195ca11af04bd3fb788c539f6600fb060b068691c38c83359186e02"
 }
