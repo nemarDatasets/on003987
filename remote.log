@@ -1,1 +1,2 @@
+73ca03e3-3de7-4a84-99c6-f068ac4f00eb autoenable=true bucket=nemar datacenter=us-east-2 encryption=none fileprefix=on003987/objects/ host=s3.amazonaws.com name=nemar-s3 port=80 protocol=https signature=v4 storageclass=STANDARD type=S3 timestamp=1782171107s
 e31ff8f6-eeb0-4495-9b4f-7cee1e9a0d40 autoenable=true bucket=openneuro.org datacenter=US encryption=none exporttree=yes fileprefix=ds003987/ host=s3.amazonaws.com name=s3-PUBLIC partsize=1GiB port=80 public=yes publicurl=https://s3.amazonaws.com/openneuro.org storageclass=STANDARD type=S3 versioning=yes timestamp=1782171106s
