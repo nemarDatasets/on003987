@@ -1,11 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "dataset_id": "on003987",
+  "source": "openneuro",
+  "source_id": "ds003987",
   "title": "EEG: Amphetamine trials 5CCPT and Probabilistic Learning",
-  "description": "EEG dataset from a placebo-controlled amphetamine study assessing cross-species electrophysiological biomarkers of behavioral dimensions. Twenty-three humans completed the 5-choice continuous performance test (5CCPT) and a probabilistic learning task (PLT) under placebo, 10 mg, and 20 mg amphetamine. Mouse data (N=28; placebo, 0.1, 0.3, and 1.0 mg/kg) are included in the code folder. The data support the Bhakta et al. 5CCPT paper (humans only) and the Cavanagh et al. PLT paper (humans and mice).",
-  "methods_description": "Human EEG was recorded in San Diego circa 2016-2019 under three drug conditions (placebo, 10 mg, 20 mg amphetamine). Raw .bdf files were imported in EEGLAB, downsampled to 500 Hz and saved as .set files. Binary-recombined EEG triggers were retranslated to 0-255 values with MATLAB scripts.",
-  "license": "CC0",
-  "dataset_type": "raw",
   "authors": {
     "James F Cavanagh": {},
     "Greg Light": {},
@@ -13,64 +11,21 @@
     "Jonathan Brigman": {},
     "Jared Young": {}
   },
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Amphetamine",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000661"
-    },
-    {
-      "term": "probabilistic learning"
-    },
-    {
-      "term": "continuous performance test"
-    },
-    {
-      "term": "cross-species biomarkers"
-    },
-    {
-      "term": "pharmacology"
-    }
-  ],
+  "license": "CC0",
+  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds003987.v1.0.0",
       "identifier_type": "DOI",
       "relation_type": "IsIdenticalTo"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/on003987",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/on003987",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
     }
   ],
-  "resource_type_specific": "EEG Dataset",
-  "modalities": [
+  "pipeline_stage": "seeded",
+  "bids_version": "1.1.1",
+  "recording_modality": [
     "eeg"
   ],
-  "sizes": [
-    "26.40 GB (421 files)"
-  ],
-  "formats": [
-    ".fdt",
-    ".json",
-    ".m",
-    ".mat",
-    ".md",
-    ".png",
-    ".pptx",
-    ".set",
-    ".tsv",
-    ".txt",
-    ".xlsx"
-  ],
-  "source_hash": "cc31d1b70195ca11af04bd3fb788c539f6600fb060b068691c38c83359186e02"
+  "datatypes": [
+    "eeg"
+  ]
 }
