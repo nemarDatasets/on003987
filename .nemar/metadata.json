@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG: Amphetamine trials 5CCPT and Probabilistic Learning",
-  "description": "EEG dataset from a double-blind amphetamine trial in 23 healthy humans, who received placebo, 10 mg, or 20 mg, while performing the five-choice continuous performance test (5CCPT) and a probabilistic learning task (PLT). The study belongs to a project on electrophysiological biomarkers of behavioral dimensions from cross-species paradigms. Data from 28 mice given placebo or amphetamine at 0.1, 0.3, or 1.0 mg/kg are provided in the code folder. The data support analyses of drug effects on EEG in humans and mice.",
-  "methods_description": "EEG was recorded in humans under three drug conditions (placebo, 10 mg, 20 mg amphetamine) during two tasks. Recordings were collected in San Diego circa 2016-2019. Trigger codes were binary recombinations re-translated to 0-255 in Matlab. Raw .bdf files were imported into EEGLAB, downsampled to 500 Hz, and saved as .set files before the import script was run.",
+  "description": "EEG dataset from a placebo-controlled amphetamine trial in 23 healthy humans (placebo, 10 mg, 20 mg) performing the five-choice continuous performance task (5CCPT) and a probabilistic learning task (PLT). Mouse data (N=28; placebo, 0.1, 0.3 and 1.0 mg/kg) are included in the code folder. It was collected as part of the UH3 phase of a project on electrophysiological biomarkers of behavioral dimensions from cross-species paradigms.",
+  "methods_description": "EEG was recorded in humans in San Diego circa 2016-2019 under three drug conditions. Raw BDF files were imported into EEGLAB, downsampled to 500 Hz and saved as .set files. Odd binary trigger codes were retranslated to 0-255 using MATLAB scripts.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -18,29 +18,22 @@
       "term": "EEG"
     },
     {
-      "term": "Amphetamine",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000661"
+      "term": "amphetamine"
     },
     {
       "term": "probabilistic learning"
     },
     {
-      "term": "continuous performance test"
+      "term": "continuous performance task"
     },
     {
       "term": "cross-species biomarkers"
     },
     {
-      "term": "mice"
+      "term": "pharmacology"
     }
   ],
   "related_identifiers": [
-    {
-      "identifier": "10.18112/openneuro.ds003987.v1.0.0",
-      "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
-    },
     {
       "identifier": "https://github.com/nemarDatasets/on003987",
       "identifier_type": "URL",
@@ -50,6 +43,11 @@
       "identifier": "https://nemar.org/dataset/on003987",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.18112/openneuro.ds003987.v1.0.0",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_specific": "EEG Dataset",
@@ -57,11 +55,12 @@
     "eeg"
   ],
   "sizes": [
-    "27.16 GB (492 files)"
+    "26.40 GB (419 files)"
   ],
   "formats": [
     ".fdt",
     ".json",
+    ".jsonl",
     ".m",
     ".mat",
     ".md",
@@ -72,5 +71,5 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "ce03c8a7454e01ab8ca632c829cc588205259398ad8522c17932390eec50c7e0"
+  "source_hash": "0575346d9f649d36690f87a3811ffd505240f3f561d03026651928692ddc9049"
 }
